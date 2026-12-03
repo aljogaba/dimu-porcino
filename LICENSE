@@ -1,17 +1,20 @@
-DIMUPorcino — Licencia de uso restringido / Todos los derechos reservados
+DIMUPorcino — Uso gratuito de la aplicación / Código propietario
 
 Copyright (c) 2026 Alberto Jorge Galindo-Barboza.
-Todos los derechos reservados.
+Todos los derechos reservados, excepto los permisos expresamente concedidos aquí y los previstos por la ley aplicable.
 
-Este software, su diseño, estructura, lógica, documentación, interfaz, métodos de cálculo y materiales asociados son propiedad intelectual de Alberto Jorge Galindo-Barboza, salvo que se indique expresamente lo contrario.
+1. Permiso de uso de la aplicación
+Se autoriza el acceso y uso gratuito de la aplicación pública mediante su interfaz, para fines científicos, académicos, docentes, técnicos o profesionales, incluida la consulta, el cálculo con datos propios y la generación de resultados e informes para el usuario. Se permite conservar, compartir y utilizar los resultados generados con datos legítimamente utilizados por el usuario, con reconocimiento de la herramienta y su autor cuando se presenten en informes, publicaciones, trabajos académicos o materiales técnicos. No se cobra por utilizar la aplicación pública. Este permiso no autoriza revender, sublicenciar o explotar comercialmente el software como producto ni ofrecer copias del mismo como servicio sin autorización escrita.
 
-No se concede permiso para copiar, redistribuir, vender, sublicenciar, modificar, publicar, empaquetar, integrar en productos comerciales, ni crear obras derivadas de este software sin autorización previa y por escrito del autor.
+2. Reconocimiento y cita
+Cita sugerida: Galindo-Barboza, A. J. (2026). DIMUPorcino: Diseño Integral de Muestreo Porcino (v0.5.2-dev). Laboratorio de Sistemas Porcícolas. https://aljogaba.github.io/dimu-porcino/
+Citar la versión utilizada, conforme a CITATION.cff o a los metadatos de la versión correspondiente. Conservar los créditos originales en las salidas e informes cuando estén presentes. No se exige atribuir al autor la autoría de los datos ni las conclusiones del usuario.
 
-El acceso al repositorio o a una versión demostrativa no implica cesión de derechos, licencia abierta, permiso de explotación comercial ni autorización para reproducir el modelo.
+3. Derechos reservados sobre el código
+El permiso de uso de la aplicación no constituye licencia de código abierto, cesión patrimonial ni permiso general para copiar, modificar, redistribuir, sublicenciar, comercializar, publicar copias independientes o integrar el código fuente, diseño, interfaz o documentación original en otros productos. Tales usos requieren autorización previa y escrita del titular, salvo los permisos legales aplicables. Se permite la descarga técnica incidental necesaria para ejecutar la aplicación en el navegador y se respetan las condiciones aplicables de la plataforma de alojamiento.
 
-La cita académica o técnica del software debe reconocer explícitamente al autor y al nombre del proyecto:
+4. Materiales ajenos y metodologías
+La reserva de derechos comprende únicamente las aportaciones originales sobre las cuales el titular posee derechos legítimos. No reivindica exclusividad sobre fórmulas estadísticas, métodos epidemiológicos generales, datos de usuarios, referencias públicas o componentes de terceros; éstos conservan sus respectivas licencias y condiciones.
 
-Galindo-Barboza, A. J. (2026). DIMUPorcino: Diseño Integral de Muestreo Porcino (v0.5.2-dev). Laboratorio de Sistemas Porcícolas.
-
-Contacto / perfil profesional:
-https://aljogaba.github.io/
+5. Alcance y responsabilidad
+Herramienta de apoyo técnico-científico en desarrollo y validación. El usuario es responsable de la legitimidad de sus datos, selección metodológica e interpretación de resultados. No se ofrece garantía de adecuación a un propósito particular ni de ausencia de errores, dentro de los límites de la ley aplicable.

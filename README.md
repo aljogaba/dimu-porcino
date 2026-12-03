@@ -38,7 +38,7 @@ npm test
 
 ## Inventario estimado
 
-El módulo usa una versión mínima del flujo de SIPRO-Porcino: hembras reproductoras, partos/hembra/año, nacidos vivos, lactancia, duración de etapas, mortalidad y reemplazos. Su salida es un inventario promedio simultáneo, no el inventario real de una fecha específica.
+El módulo usa una implementación propia simplificada, basada en metodologías generales de flujo productivo y en las aportaciones propias del autor al desarrollo de SIPRO-Porcino: hembras reproductoras, partos/hembra/año, nacidos vivos, lactancia, duración de etapas, mortalidad y reemplazos. Su salida es un inventario promedio simultáneo, no el inventario real de una fecha específica.
 
 ## Cita sugerida
 
@@ -50,4 +50,8 @@ Consulte también `CITATION.cff`.
 
 © 2026 Alberto Jorge Galindo-Barboza. Todos los derechos reservados.
 
-El uso, distribución, modificación, reproducción o explotación de este software requiere autorización expresa del autor. Consulte `LICENSE`.
+La aplicación pública es de uso gratuito, con reconocimiento de la herramienta y su autor cuando se utilicen sus resultados en publicaciones, informes y materiales técnicos. El código fuente y las aportaciones originales permanecen propietarios; no se concede una licencia de código abierto. Los métodos epidemiológicos y estadísticos generales, los datos de usuarios y los componentes de terceros conservan su régimen propio. Consultar [LICENSE](LICENSE) y [CITATION.cff](CITATION.cff).
+
+## Protección y citación científica
+
+Ruta documental prevista: registro del programa de cómputo ante INDAUTOR, publicación de una versión identificable y obtención de DOI de software, con metadatos de autoría y cita actualizados. No se ha solicitado registro ni asignado DOI. Revisar condiciones del depósito y derechos de terceros antes de archivar una versión; no publicar hojas de cálculo privadas ni datos de usuarios. El DOI no sustituye al registro de derechos de autor.

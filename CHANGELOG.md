@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-03 — Adecuación documental de derechos
+
+- LICENSE armonizado con Epi 2×2: uso gratuito de la aplicación con cita y reserva de derechos sobre el código original; exclusión de métodos generales, datos y componentes ajenos.
+- README precisa la procedencia propia del módulo de inventarios y documenta ruta futura INDAUTOR/DOI.
+- Sin cambios de fórmulas, código ejecutable, interfaz, datos ni versión funcional; sin trámites de registro ejecutados.
+
 ## 0.5.2-dev
 
 - Se añadieron los distintivos numéricos 04 y 05 en las secciones de Resultado y Métodos.
