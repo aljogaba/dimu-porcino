@@ -63,4 +63,4 @@ Los porcentajes deben provenir preferentemente de rendimientos históricos del m
 
 La salida es un inventario promedio simultáneo. El inventario real de la fecha de muestreo tiene prioridad.
 
-**Nota de versión v0.5.2-dev:** la fórmula de detección de variantes se conserva como referencia metodológica y función del núcleo; no implica una meta habilitada o recomendada por la interfaz. Consultar [manual](manual-usuario.md) y [validación](validation.md). Los casos de prueba y límites de aplicación no constituyen validación integral.
+**Nota de versión v0.5.2-dev:** la fórmula de detección de variantes se conserva como referencia metodológica y función del núcleo; corresponde a una opción inferencial experimental disponible en el desplegable de la interfaz, no a una meta recomendada automáticamente. Consultar [manual](manual-usuario.md) y [validación](validation.md). Los casos de prueba y límites de aplicación no constituyen validación integral.
