@@ -17,3 +17,5 @@ Base revisada: commit `6b8b9befd6706fa123f2b2070bae81c8cd7221a3`. Historial Git 
 - [ ] Registrar comprobante y DOI sólo cuando existan.
 
 El DOI identifica versión, no sustituye registro jurídico. 2026-12-03: creado expediente, manual, arquitectura y validación documental; no se ejecutaron pruebas nuevas ni cambios funcionales.
+
+2026-12-03: revisión de avisos de uso público en la interfaz y reportes existentes; textos alineados con LICENSE, sin modificar algoritmos. Comprobación de despliegue y recorrido en navegador pendiente.
