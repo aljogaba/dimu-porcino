@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-03 — Licencia integrada en la aplicación
+- Ventana de licencia común que lee LICENSE del propio sitio; diálogo excluido de impresión. Sin cambio de condiciones, créditos, cálculo ni versión funcional.
+
 ## 2026-12-03 — Coherencia de avisos públicos PA-04
 - Aviso visible de licencia y, cuando corresponde, reporte HTML alineados con LICENSE y cita. Sin cambios de cálculos ni versión funcional.
 

@@ -138,12 +138,24 @@
       </div>
       <div class="footer-card">
         <strong>Licencia y derechos</strong>
-        <p>© 2026 Alberto Jorge Galindo-Barboza. Derechos reservados sobre aportaciones originales. Uso gratuito de la aplicación con cita; código propietario. Se respetan los derechos de terceros. <a href="https://github.com/aljogaba/dimu-porcino/blob/main/LICENSE" target="_blank" rel="noopener">Licencia completa</a>.</p>
+        <p>© 2026 Alberto Jorge Galindo-Barboza. Derechos reservados sobre aportaciones originales. Uso gratuito de la aplicación con cita; código propietario. Se respetan los derechos de terceros. <a href="LICENSE" data-tool-license aria-haspopup="dialog">Licencia completa</a>.</p>
         
         <p><a href="https://aljogaba.github.io/" target="_blank" rel="noopener">Perfil profesional</a></p>
       </div>
     </div>
   </footer>
+
+  <dialog id="tool-license-dialog" class="tool-license-dialog" aria-labelledby="tool-license-title">
+    <div class="tool-license-header">
+      <div><p class="tool-license-kicker">Laboratorio de Sistemas Porcícolas</p><h2 id="tool-license-title">Licencia y condiciones de uso</h2></div>
+      <button type="button" class="tool-license-close" data-license-close aria-label="Cerrar licencia" autofocus>×</button>
+    </div>
+    <div class="tool-license-content" tabindex="0" aria-label="Texto íntegro de la licencia">
+      <p class="tool-license-status" role="status">Cargando licencia…</p>
+      <div class="tool-license-text"></div>
+    </div>
+    <div class="tool-license-actions"><button type="button" class="tool-license-done" data-license-close>Cerrar</button></div>
+  </dialog>
 
   <script src="js/modules/calculators.js"></script>
   <script src="js/modules/inventory.js"></script>

@@ -19,3 +19,5 @@ Base revisada: commit `6b8b9befd6706fa123f2b2070bae81c8cd7221a3`. Historial Git 
 El DOI identifica versión, no sustituye registro jurídico. 2026-12-03: creado expediente, manual, arquitectura y validación documental; no se ejecutaron pruebas nuevas ni cambios funcionales.
 
 2026-12-03: revisión de avisos de uso público en la interfaz y reportes existentes; textos alineados con LICENSE, sin modificar algoritmos. Comprobación de despliegue y recorrido en navegador pendiente.
+
+2026-12-03: licencia integrada en la aplicación; componente común tool-shell reutilizado del commit SIPRO-Porcino 9054cbe67131003644a907a15dd8a57d244a527e (misma autoría, reutilización propia autorizada), fuente única LICENSE; diálogo excluido de impresión. Sin cambios de condiciones, créditos o cálculos ni dependencia de ejecución entre repositorios. Verificar navegador, teclado, móvil, impresión y publicación.
