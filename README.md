@@ -55,3 +55,10 @@ La aplicación pública es de uso gratuito, con reconocimiento de la herramienta
 ## Protección y citación científica
 
 Ruta documental prevista: registro del programa de cómputo ante INDAUTOR, publicación de una versión identificable y obtención de DOI de software, con metadatos de autoría y cita actualizados. No se ha solicitado registro ni asignado DOI. Revisar condiciones del depósito y derechos de terceros antes de archivar una versión; no publicar hojas de cálculo privadas ni datos de usuarios. El DOI no sustituye al registro de derechos de autor.
+
+## Documentación y expediente
+- [Manual de usuario](docs/manual-usuario.md)
+- [Arquitectura técnica](docs/arquitectura.md)
+- [Fórmulas](docs/formulas.md)
+- [Validación](docs/validation.md)
+- [Trazabilidad y preparación para registro](docs/trazabilidad-registro.md)

@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-03 — Adecuación documental PA-04
+- Manual, arquitectura, validación y expediente de trazabilidad incorporados; referencias enlazadas. Se conserva versión v0.5.2-dev; no se modifican cálculos ni se ejecutan pruebas nuevas.
+
 ## 2026-12-03 — Adecuación documental de derechos
 
 - LICENSE armonizado con Epi 2×2: uso gratuito de la aplicación con cita y reserva de derechos sobre el código original; exclusión de métodos generales, datos y componentes ajenos.
